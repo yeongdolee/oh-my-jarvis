@@ -1,0 +1,14 @@
+# Hermes config 예시. 진짜 설정은 ~/.hermes/config.yaml에 있다.
+# 이 파일은 예시만 보여준다. 키는 여기에 안 넣는다.
+
+model:
+  provider: ollama
+  default: qwen3:8b
+  # Codex로 테스트할 때만:
+  # provider: openai-codex
+  # hermes model에서 OpenAI Codex를 고르고 ChatGPT 계정으로 로그인한다.
+
+gateway:
+  enabled: true
+  port: 8642
+  # 8642 포트를 인터넷에 직접 열지 않는다. Headscale 안에서만 연결한다.

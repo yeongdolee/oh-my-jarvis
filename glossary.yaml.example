@@ -1,0 +1,10 @@
+# STT 용어집 예시. 자기 분야 용어로 바꿔서 glossary.yaml로 저장한다.
+# faster-whisper hotwords / initial_prompt에 쓴다. 224토큰 이하로 유지한다.
+terms:
+  - OSCL
+  - Studily
+  - OpenJarvis
+  - Hermes
+  - GitHub
+  - API
+  - Ollama

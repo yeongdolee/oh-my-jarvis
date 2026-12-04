@@ -1,0 +1,8 @@
+.env
+*.tar.gz
+*.zip
+jarvis.yaml.local
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
