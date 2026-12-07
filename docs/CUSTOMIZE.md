@@ -20,6 +20,10 @@ Claude 구독은 다른 하네스에 안 된다. Claude를 쓰고 싶으면 API 
 
 `tts.provider: kokoro`가 기본이다. `edge` / `piper` / `elevenlabs`로 바꿀 수 있다. ElevenLabs는 유료, 무료는 한 달 10분 정도다.
 
+## 음성 답변 이모지
+
+TTS가 이모지 이름이나 특수 기호를 소리 내어 읽을 수 있어 음성 답변은 기본적으로 텍스트만 쓴다. 사용자가 글자로 이모티콘을 명시적으로 요청한 경우만 예외다. 다시 허용하려면 `jarvis.yaml`에서 주석 처리된 `voice.emoji` 설정을 풀고 `true`로 바꾼다.
+
 ## STT
 
 `stt.model: medium`이 기본이다. `small` / `large-v3`로 바꿀 수 있다. tiny/base는 IT 용어에 약하다.
